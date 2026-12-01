@@ -1,9 +1,8 @@
 /* the styles for the elements */
 body {
 	width: 100%;
-    max-width: 1920px;
-    margin: auto;
-    padding: 0;
+    max-width: 1600px;
+    min-width: 900px;
     font-family: Arial, Helvetica, sans-serif;
     background-color:white;
 }
@@ -28,6 +27,11 @@ header h1 {
 
 header h2 {
         font-size: 150%;
+        color:darkolivegreen;
+}
+
+header h3 {
+        font-size: 125%;
         color:darkolivegreen;
 }
 
@@ -59,26 +63,139 @@ main {
 /* the styles for section*/
 section {
     width: 100%;
-    float: left;
     padding-bottom: 40px;
+        h2 {
+        text-align: center;
+        font-size: 200%;
+        color:darkolivegreen;
+        }
 }
-
 
 div {
     img {
-        width: 24.2%;             /* 1860 / 1920 x 100 = 96.875*/
-        max-width: 1860px;
+        width: 40%;
+        max-width: 800px;
+        min-width: 500px;
         height:auto;
         object-fit: contain;
+        padding-right: 2em;
+        padding-bottom: 2em;
+        float: left;
     }
-    float: left;
+
+.container {
+    display: flex;
+    background-color: white;
+    padding-bottom: 3em;
+    }
+
+.container div {
+    min-height: 350px;
+    header h3 {
+        font-size: 130%;
+        font-weight:bolder;
+        color: white
+    }
 }
+}
+
+/* the styles for the contact form*/
+form.contact-form {                 /*border box*/
+    border: 2px  solid  black;
+    margin-top: 100px;
+    margin-left: 0; 
+    padding: 0  1em  1em  1em;
+    max-width: 95%;
+    min-width: 40%;
+    box-sizing: border-box;
+    h4 {
+        text-align: center;
+        font-size: 130%;
+        }
+    }
+
+input [type=text] {                /*name & contact info*/
+  width: 95%;
+  padding: 12px;
+  margin: 10px 0;
+  box-sizing: border-box;    
+}
+
+fieldset {  
+    float: left;                      /*fieldset box*/
+    width: 95%;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    padding-top: .5em;
+    legend {
+        font-weight:bolder;
+        margin-bottom: .5em;
+    }
+    label {
+        width: 20em;
+        text-align: left;
+    }
+}
+
+textarea {
+        margin:0;
+        width: 96%;
+        font-family: Arial, Helvetica, sans-serif;
+}
+
+button  [type="submit"] {
+    width:30px;
+}
+
+/* style for the photo gallery */
+* {
+    box-sizing: border-box;
+    }
+
+div.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+}
+
+div.gallery-item {
+    margin: 5px;
+    border: 1px solid #ccc;
+    width: 470px;
+}
+
+div.gallery-item:hover {
+    border: 1px solid #777;
+}
+
+div.gallery-item img {
+    width: 100%;
+    height: auto;
+}
+
+div.gallery-item div.desc {
+    padding: 15px;
+    text-align: center;
+}
+/*
+@media only screen and (max-width: 768px) {
+  div.gallery-item {
+    width: calc(50% - 20px);
+  }
+}
+
+@media only screen and (max-width: 480px) {
+  div.gallery-item {
+    width: calc(100% - 20px);
+  }
+}*/
 
 
 /* the styles for footer*/
 footer {
-    position:fixed;
+    position: fixed;
     width: 100%;
+    max-width: 1600px;
     bottom: 0;
     background-color:rgb(67, 113, 113);
     color:white;
