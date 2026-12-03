@@ -4,6 +4,7 @@ body {
     max-width: 1600px;
     min-width: 900px;
     font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
     background-color:white;
 }
 
@@ -26,7 +27,7 @@ header h1 {
 }
 
 header h2 {
-        font-size: 150%;
+        font-size: 175%;
         color:darkolivegreen;
 }
 
@@ -63,6 +64,7 @@ main {
 /* the styles for section*/
 section {
     width: 100%;
+    padding-top: 20px;
     padding-bottom: 40px;
         h2 {
         text-align: center;
@@ -71,6 +73,7 @@ section {
         }
 }
 
+/* the styles for the photo and description container */
 div {
     img {
         width: 40%;
@@ -78,31 +81,29 @@ div {
         min-width: 500px;
         height:auto;
         object-fit: contain;
-        padding-right: 2em;
+        padding-right: 0em;
         padding-bottom: 2em;
         float: left;
     }
+    .container {
+        display: flex;
+        background-color: white;
+        padding-bottom: 5em;
+        }
 
-.container {
-    display: flex;
-    background-color: white;
-    padding-bottom: 3em;
+    .container div {
+        header h3 {
+            font-size: 130%;
+            font-weight:bolder;
+            color: white
+        } 
     }
-
-.container div {
-    min-height: 350px;
-    header h3 {
-        font-size: 130%;
-        font-weight:bolder;
-        color: white
-    }
-}
 }
 
 /* the styles for the contact form*/
 form.contact-form {                 /*border box*/
     border: 2px  solid  black;
-    margin-top: 100px;
+    margin-top: 50px;
     margin-left: 0; 
     padding: 0  1em  1em  1em;
     max-width: 95%;
